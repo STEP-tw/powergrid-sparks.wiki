@@ -1,1 +1,1 @@
-![](https://github.com/STEP-tw/powergrid-sparks/blob/master/wiki/firstMockup.jpg)
+![](https://github.com/STEP-tw/powergrid-sparks/blob/master/wiki/secondMockup.jpg)![](https://github.com/STEP-tw/powergrid-sparks/blob/master/wiki/firstMockup.jpg)
