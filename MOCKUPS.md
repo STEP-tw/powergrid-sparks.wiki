@@ -1,1 +1,4 @@
-![](https://github.com/STEP-tw/powergrid-sparks/blob/master/wiki/secondMockup.jpg)![](https://github.com/STEP-tw/powergrid-sparks/blob/master/wiki/firstMockup.jpg)
+[[/wiki/firstMockup.jpg]][[/wiki/secondMockup.jpg]]
+[[/wiki/thirdMockup.jpg]][[/wiki/fourthMockup.jpg]]
+[[/wiki/fifthMockup.jpg]][[/wiki/sixthMockup.jpg]]
+[[/wiki/seventhMockup.jpg]]
